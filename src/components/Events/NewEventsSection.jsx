@@ -11,7 +11,6 @@ export default function NewEventsSection() {
     queryKey: ["events", { max: 3 }],
     queryFn: ({ signal, queryKey }) => fetchEvents({ signal, ...queryKey[1] }),
     staleTime: 50000,
-    // gcTime:100000 default time 5 mins
   });
 
   let content;
